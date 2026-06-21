@@ -1,0 +1,9 @@
+/**
+ * services/ — Business logic layer.
+ *
+ * Services orchestrate operations that may span multiple repositories
+ * or external APIs. They are framework-agnostic (no req/res objects)
+ * and fully unit-testable in isolation.
+ *
+ * Example: authService.js  →  hashPassword, generateToken, verifyToken
+ */

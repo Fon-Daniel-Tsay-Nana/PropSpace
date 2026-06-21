@@ -1,0 +1,10 @@
+/**
+ * repositories/ — Data-access layer.
+ *
+ * Each repository wraps a Mongoose model and exposes plain async
+ * methods (findById, create, update, delete …). Services call
+ * repositories — repositories NEVER call services. This separation
+ * makes it trivial to swap the database without touching business logic.
+ *
+ * Example: userRepository.js  →  findByEmail, createUser
+ */

@@ -1,0 +1,11 @@
+/**
+ * middleware/ — Express middleware functions.
+ *
+ * Place cross-cutting concerns here: authentication guards, role-based
+ * access control, request validation (e.g. Zod/Joi schemas), rate
+ * limiting, and async error wrapping helpers.
+ *
+ * Example: authMiddleware.js  →  exports.protect, exports.restrictTo
+ *          errorHandler.js    →  global Express error handler
+ *          validate.js        →  schema validation wrapper
+ */

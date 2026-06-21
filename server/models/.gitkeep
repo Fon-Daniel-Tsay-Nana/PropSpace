@@ -1,0 +1,10 @@
+/**
+ * models/ — Mongoose schemas and model definitions.
+ *
+ * Each file exports one compiled Mongoose model. Schema validation,
+ * virtual fields, instance methods, and pre/post hooks live here.
+ * Models are consumed exclusively by repositories — never directly
+ * by services or controllers.
+ *
+ * Example: User.js  →  module.exports = mongoose.model('User', userSchema)
+ */

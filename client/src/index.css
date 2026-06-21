@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* PropSpace Design Tokens */
+:root {
+  --color-primary: #4f46e5;   /* Indigo */
+  --color-secondary: #0ea5e9; /* Sky */
+  --color-accent: #f59e0b;    /* Amber */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-slate-50 text-slate-900 antialiased;
+}

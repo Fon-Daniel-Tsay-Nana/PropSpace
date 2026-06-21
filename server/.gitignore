@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment secrets — copy .env.example → .env and fill in values
+.env
+
+# Runtime / OS artefacts
+dist/
+*.log
+.DS_Store
+Thumbs.db

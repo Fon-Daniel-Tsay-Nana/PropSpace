@@ -1,0 +1,11 @@
+/**
+ * controllers/ — Request/response handlers.
+ *
+ * Each controller function receives (req, res, next) from a route,
+ * calls the corresponding service layer for business logic, and
+ * sends back a structured JSON response. Controllers must NOT
+ * contain business logic or database queries — that belongs in
+ * services/ and repositories/ respectively.
+ *
+ * Example: authController.js  →  exports.register, exports.login
+ */
